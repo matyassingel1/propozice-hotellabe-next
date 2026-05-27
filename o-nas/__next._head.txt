@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[41181,["/propozice-hotellabe-next/_next/static/chunks/03yql2pwcnpma.js"],"ViewportBoundary"]
+3:I[41181,["/propozice-hotellabe-next/_next/static/chunks/03yql2pwcnpma.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"HOTEL Labe *** Pardubice — 170 lůžek, 85 pokojů, kongresový sál pro 140 osob na Masarykově náměstí"}],["$","meta","1",{"name":"description","content":"HOTEL Labe — největší a nejznámější tříhvězdičkový hotel v Pardubicích, přímo na Masarykově náměstí. 170 lůžek v 85 pokojích a 5 apartmá, restaurace pro 160 osob, kongresový sál pro 140 osob ve 13. patře, Wi-Fi 12 Mbps, snídaně v ceně."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"v7VxeG3Szj4jUdlslM0jt"}
